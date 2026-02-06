@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Academy - Learn AI Automation & Consulting</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://www.google.com/recaptcha/api.js?render=6LcXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>AI Academy</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+            </ul>
+            <button class="cta-btn" onclick="openModal('freeCourse')">Get Started</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Learn AI Automation & Consulting — <span class="gradient-text">Build Real Agents, Ship Real Value</span></h1>
+                <p class="hero-description">Practical courses + AI-guided consulting for professionals. Start with a free 7-day mini course.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="openModal('freeCourse')">Get Started — Free Mini Course</button>
+                    <button class="btn-secondary" onclick="openModal('demo')">Book a Demo</button>
+                </div>
+                <div class="trust-row">
+                    <span>Trusted by 500+ learners • Money-back 7 days</span>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="course-card">
+                    <div class="card-header">AI Agent Fundamentals</div>
+                    <div class="progress-bar"><div class="progress"></div></div>
+                    <div class="card-stats">65% Complete • 2h left</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M5 13.18V17.18C5 17.18 7.5 19 12 19S19 17.18 19 17.18V13.18" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>AI-first Curriculum</h3>
+                    <p>Learn from industry experts with hands-on projects and real-world applications.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M21 12V19C21 20.1 20.1 21 19 21H5C3.9 21 3 20.1 3 19V5C3 3.9 3.9 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Hands-on Agent Labs</h3>
+                    <p>Build actual AI agents in our interactive labs with guided tutorials.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                            <path d="M17 21V19C17 17.9 16.1 17 15 17H9C7.9 17 7 17.9 7 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M6 21V19C6 16.79 7.79 15 10 15L14 15C16.21 15 18 16.79 18 19V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>1:1 Consulting</h3>
+                    <p>Get personalized guidance from AI consultants to accelerate your learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Learn</h3>
+                    <p>Start with micro-courses covering AI fundamentals and automation techniques</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Build</h3>
+                    <p>Apply knowledge in hands-on labs with templates and guided projects</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Consult</h3>
+                    <p>Get AI consultant support for deployment and real-world implementation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Highlights -->
+    <section id="courses" class="courses">
+        <div class="container">
+            <h2 class="section-title">Featured Courses</h2>
+            <div class="courses-carousel">
+                <div class="course-card">
+                    <h3>AI Agent Fundamentals</h3>
+                    <ul>
+                        <li>Building your first AI agent</li>
+                        <li>Natural language processing</li>
+                        <li>Integration patterns</li>
+                    </ul>
+                    <div class="course-meta">
+                        <span class="instructor">Hussain Ahmed Madni</span>
+                        <span class="duration">8 hours</span>
+                    </div>
+                    <button class="btn-outline">View Syllabus</button>
+                </div>
+                <div class="course-card">
+                    <h3>Automation Workflows</h3>
+                    <ul>
+                        <li>Process automation design</li>
+                        <li>API integrations</li>
+                        <li>Error handling & monitoring</li>
+                    </ul>
+                    <div class="course-meta">
+                        <span class="instructor">Mike Rodriguez</span>
+                        <span class="duration">12 hours</span>
+                    </div>
+                    <button class="btn-outline">View Syllabus</button>
+                </div>
+                <div class="course-card">
+                    <h3>AI Consulting Mastery</h3>
+                    <ul>
+                        <li>Client needs assessment</li>
+                        <li>Solution architecture</li>
+                        <li>Project delivery</li>
+                    </ul>
+                    <div class="course-meta">
+                        <span class="instructor">Alex Thompson</span>
+                        <span class="duration">16 hours</span>
+                    </div>
+                    <button class="btn-outline">View Syllabus</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Demo -->
+    <section id="features" class="ai-demo">
+        <div class="container">
+            <h2 class="section-title">Try Our AI Assistant</h2>
+            <div class="demo-widget">
+                <div class="chat-interface">
+                    <div class="chat-header">AI Learning Assistant</div>
+                    <div class="chat-messages" id="chatMessages">
+                        <div class="message ai-message">
+                            <span>Hi! Ask me anything about AI automation or our courses.</span>
+                        </div>
+                    </div>
+                    <div class="chat-input">
+                        <input type="text" id="demoInput" placeholder="Ask about AI automation...">
+                        <button onclick="sendDemoMessage()">Send</button>
+                    </div>
+                </div>
+                <button class="btn-secondary" onclick="openModal('aiConsult')">Talk with our AI Consultant</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="testimonials-carousel">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <p>"The AI automation course transformed how I approach client projects. I've increased my consulting rates by 300%."</p>
+                        <div class="testimonial-author">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='25' fill='%23667eea'/%3E%3Ctext x='25' y='30' text-anchor='middle' fill='white' font-size='20'%3EJS%3C/text%3E%3C/svg%3E" alt="John Smith">
+                            <div>
+                                <strong>John Smith</strong>
+                                <span>Senior Developer, TechCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Hands-on labs made complex AI concepts easy to understand. Now I'm building agents for Fortune 500 clients."</p>
+                        <div class="testimonial-author">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='50' height='50' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='25' fill='%23764ba2'/%3E%3Ctext x='25' y='30' text-anchor='middle' fill='white' font-size='20'%3EMJ%3C/text%3E%3C/svg%3E" alt="Maria Johnson">
+                            <div>
+                                <strong>Maria Rao</strong>
+                                <span>AI Consultant, Freelance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="partner-logos">
+                <div class="logo">Google</div>
+                <div class="logo">Microsoft</div>
+                <div class="logo">Amazon</div>
+                <div class="logo">OpenAI</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Choose Your Learning Path</h2>
+            <div class="pricing-toggle">
+                <span>Monthly</span>
+                <label class="toggle">
+                    <input type="checkbox" id="pricingToggle">
+                    <span class="slider"></span>
+                </label>
+                <span>Yearly <small>(Save 20%)</small></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">$0<span>/month</span></div>
+                    <ul>
+                        <li>7-day mini course</li>
+                        <li>Basic AI templates</li>
+                        <li>Community access</li>
+                    </ul>
+                    <button class="btn-outline">Get Started</button>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Pro</h3>
+                    <div class="price">$97<span>/month</span></div>
+                    <ul>
+                        <li>All courses & templates</li>
+                        <li>Hands-on labs</li>
+                        <li>Weekly group calls</li>
+                        <li>Certificate of completion</li>
+                    </ul>
+                    <button class="btn-primary">Start Learning</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Agency</h3>
+                    <div class="price">$297<span>/month</span></div>
+                    <ul>
+                        <li>Everything in Pro</li>
+                        <li>1:1 consulting sessions</li>
+                        <li>Dedicated support</li>
+                        <li>White-label materials</li>
+                    </ul>
+                    <button class="btn-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">What's included in the free mini course?</button>
+                    <div class="faq-answer">
+                        <p>The 7-day mini course covers AI automation basics, includes 3 hands-on exercises, and gives you access to our starter template library.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do I need programming experience?</button>
+                    <div class="faq-answer">
+                        <p>No programming experience required! Our courses are designed for business professionals and include visual, no-code approaches to AI automation.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What's your refund policy?</button>
+                    <div class="faq-answer">
+                        <p>We offer a 7-day money-back guarantee. If you're not satisfied with the course quality, we'll refund your payment in full.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Ready to Start Learning?</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Questions about our courses? Need help choosing the right path? We're here to help.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2"/>
+                                    <polyline points="22,6 12,13 2,6" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </span>
+                            <span>hello@aiacademy.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M21 15C21 15.5304 20.7893 16.0391 20.4142 16.4142C20.0391 16.7893 19.5304 17 19 17H7L3 21V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V15Z" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </span>
+                            <span>Live chat support</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 3L1 9L12 15L21 10.09V17H23V9L12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                    <path d="M5 13.18V17.18C5 17.18 7.5 19 12 19S19 17.18 19 17.18V13.18" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                            </span>
+                            <span>Student success team</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required aria-describedby="name-error">
+                        <div class="error-message" id="name-error" role="alert" aria-live="polite"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required aria-describedby="email-error">
+                        <div class="error-message" id="email-error" role="alert" aria-live="polite"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" aria-describedby="phone-help">
+                        <div class="help-text" id="phone-help">Optional - for faster response</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="interest">I'm interested in *</label>
+                        <select id="interest" name="interest" required aria-describedby="interest-error">
+                            <option value="">Please select...</option>
+                            <option value="mini-course">Free Mini Course</option>
+                            <option value="full-course">Full Course Access</option>
+                            <option value="consulting">1:1 AI Consulting</option>
+                        </select>
+                        <div class="error-message" id="interest-error" role="alert" aria-live="polite"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Tell us about your goals *</label>
+                        <textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea>
+                        <div class="error-message" id="message-error" role="alert" aria-live="polite"></div>
+                    </div>
+                    
+                    <!-- UTM Hidden Fields -->
+                    <input type="hidden" name="utm_source" id="utm_source">
+                    <input type="hidden" name="utm_medium" id="utm_medium">
+                    <input type="hidden" name="utm_campaign" id="utm_campaign">
+                    <input type="hidden" name="utm_term" id="utm_term">
+                    <input type="hidden" name="utm_content" id="utm_content">
+                    <input type="hidden" name="recaptcha_token" id="recaptcha_token">
+                    
+                    <button type="submit" class="btn-primary submit-btn">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-spinner" style="display: none;">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            Sending...
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AI Academy</h3>
+                    <p>Learn AI automation and consulting from industry experts.</p>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Courses</h4>
+                    <a href="#">AI Fundamentals</a>
+                    <a href="#">Automation Workflows</a>
+                    <a href="#">Consulting Mastery</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <a href="#">Blog</a>
+                    <a href="#">Templates</a>
+                    <a href="#">Community</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Get weekly AI automation tips</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Academy. All rights reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA -->
+    <div class="floating-cta">
+        <button onclick="openModal('consultation')">Book Free Consultation</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="close" onclick="closeModal()" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+    
+    <!-- Success Toast -->
+    <div id="successToast" class="toast" role="alert" aria-live="assertive" style="display: none;">
+        <div class="toast-content">
+            <span class="toast-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 11L12 14L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M21 12V19C21 20.1 20.1 21 19 21H5C3.9 21 3 20.1 3 19V5C3 3.9 3.9 3 5 3H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </span>
+            <div class="toast-text">
+                <strong>Success!</strong>
+                <p id="toastMessage"></p>
+            </div>
+            <button class="toast-close" onclick="closeToast()" aria-label="Close notification">&times;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
